@@ -52,7 +52,6 @@ No installation wizard required.
 ```text
 XYToolZ/
 ├── XYToolZ_v3.1.bat
-├── XYToolZ.ico
 ├── README.md
 └── LICENSE
 ```
